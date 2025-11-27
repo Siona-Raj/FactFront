@@ -1,0 +1,30 @@
+﻿# Node
+node_modules/
+
+# Environment files
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs
+*.log
+
+# Build
+dist/
+build/
+
+# VSCode
+.vscode/
+
+# npm
+package-lock.json
+
+# Local overrides
+.local
+
+# Ignore any npm and yarn lock inside node_modules
+node_modules/**/package-lock.json
